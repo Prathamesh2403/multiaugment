@@ -5,11 +5,6 @@
   Generate synthetic variations of your <strong>text</strong>, <strong>images</strong>, and <strong>audio</strong> datasets — from the command line.
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/python-3.6+-blue.svg" alt="Python 3.6+"/>
-  <img src="https://img.shields.io/badge/license-MIT-green.svg" alt="MIT License"/>
-</p>
-
 ---
 
 ## What is multiaugment?
